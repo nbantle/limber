@@ -94,15 +94,6 @@ export const KNEE = [
 
   // ───────────── Court warm-up (pregame) ─────────────
   {
-    id: 'easy-jog', name: 'Easy Jog in Place', type: 'strength', mode: 'time', duration: 180,
-    primary: ['calves', 'quads'], secondary: ['hamstrings', 'glutes'],
-    cues: ['Jog lightly in place, or around the gym, or ride a stationary bike.', 'Stay relaxed and easy — conversation pace.', 'Keep going until you break a light sweat.', 'Land softly on the balls of your feet.'],
-    anim: { anchor: 'hip', steady: true, dur: 0.38, hold: 0.05, frames: [
-      { t: 4, aL: [155, 70], aR: [205, 125], lR: [176, 232, 200], lL: [182, 180, 150], lift: 0.6 },
-      { t: 4, aR: [155, 70], aL: [205, 125], lL: [176, 232, 200], lR: [182, 180, 150], lift: 0.6 },
-    ] },
-  },
-  {
     id: 'lateral-leg-swing', name: 'Side-to-Side Leg Swings', type: 'stretch', mode: 'reps', reps: 10, sided: true,
     primary: ['adductors', 'glutes'], secondary: ['hipFlexors'],
     cues: ['Face a wall and rest your hands on it.', 'Swing one leg across in front of you, then out to the side.', 'Keep your hips square and your torso still.', 'Start small and let the range grow.'],

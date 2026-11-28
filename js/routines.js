@@ -155,9 +155,8 @@ export const EXPLORE = [
   },
   {
     id: 'x-knee-pregame', name: 'Pregame Knee Routine', goal: 'Recovery', level: 'Beginner', rest: 5,
-    desc: 'About 12 minutes before a game or scrimmage: warms the knee and loads it gradually before sprinting and cutting. Everything is half speed until the build-up sprints (50%, 75%, then 90%). During the game keep moving at stoppages so the knee doesn\'t stiffen; ice 10–15 minutes afterward if it\'s achy or swollen. Stop right away for sharp pain, catching or locking, or the knee giving way.',
-    steps: [T('easy-jog', 180),
-      R('leg-swings', 10), R('lateral-leg-swing', 10),
+    desc: 'About 10 minutes before a game or scrimmage: warms the knee and loads it gradually before sprinting and cutting. Everything is half speed until the build-up sprints (50%, 75%, then 90%). During the game keep moving at stoppages so the knee doesn\'t stiffen; ice 10–15 minutes afterward if it\'s achy or swollen. Stop right away for sharp pain, catching or locking, or the knee giving way.',
+    steps: [R('leg-swings', 10), R('lateral-leg-swing', 10),
       R('glute-bridge', 10), R('mini-squat', 10), R('band-lateral-walk', 10, 2),
       T('walking-lunge', 40), T('side-shuffle', 40), T('backpedal', 40),
       R('build-up-sprints', 4), R('cut-and-stop', 6)],

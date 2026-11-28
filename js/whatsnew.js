@@ -5,7 +5,7 @@ export const RELEASES = [
     id: 9,
     date: 'November 2026',
     items: [
-      ['body', 'Pregame Knee Routine', 'A 12-minute warm-up for game day in Explore → Recovery: easy jog, leg swings, activation, court movement prep and build-up sprints. Seven new court warm-up exercises.'],
+      ['body', 'Pregame Knee Routine', 'A 10-minute warm-up for game day in Explore → Recovery: leg swings, activation, court movement prep and build-up sprints. Six new court warm-up exercises.'],
     ],
   },
   {
