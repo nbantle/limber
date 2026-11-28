@@ -154,6 +154,15 @@ export const EXPLORE = [
     steps: [T('single-leg-stand', 30, { sets: 3 }), T('single-leg-stand-eyes-closed', 15, { sets: 3 }), T('tandem-walk', 30, { sets: 2 })],
   },
   {
+    id: 'x-knee-pregame', name: 'Pregame Knee Routine', goal: 'Recovery', level: 'Beginner', rest: 5,
+    desc: 'About 12 minutes before a game or scrimmage: warms the knee and loads it gradually before sprinting and cutting. Everything is half speed until the build-up sprints (50%, 75%, then 90%). During the game keep moving at stoppages so the knee doesn\'t stiffen; ice 10–15 minutes afterward if it\'s achy or swollen. Stop right away for sharp pain, catching or locking, or the knee giving way.',
+    steps: [T('easy-jog', 180),
+      R('leg-swings', 10), R('lateral-leg-swing', 10),
+      R('glute-bridge', 10), R('mini-squat', 10), R('band-lateral-walk', 10, 2),
+      T('walking-lunge', 40), T('side-shuffle', 40), T('backpedal', 40),
+      R('build-up-sprints', 4), R('cut-and-stop', 6)],
+  },
+  {
     id: 'x-lower-back', name: 'Lower Back Relief', goal: 'Recovery', level: 'Beginner', rest: 5,
     desc: 'Gentle stretches plus a little core work for a stiff lower back. Stop any move that sends pain down your leg or makes it worse.',
     steps: [T('knee-to-chest', 30), T('double-knee-chest', 30), T('cat-cow', 40), T('childs-pose', 40), T('lying-twist', 30), R('glute-bridge', 10), R('bird-dog', 6), T('cobra', 20)],

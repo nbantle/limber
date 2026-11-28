@@ -91,4 +91,69 @@ export const KNEE = [
       { t: 0, aL: [150, 160], aR: [150, 160], lL: [172, 182], lR: [188, 186, 110] },
     ] },
   },
+
+  // ───────────── Court warm-up (pregame) ─────────────
+  {
+    id: 'easy-jog', name: 'Easy Jog in Place', type: 'strength', mode: 'time', duration: 180,
+    primary: ['calves', 'quads'], secondary: ['hamstrings', 'glutes'],
+    cues: ['Jog lightly in place, or around the gym, or ride a stationary bike.', 'Stay relaxed and easy — conversation pace.', 'Keep going until you break a light sweat.', 'Land softly on the balls of your feet.'],
+    anim: { anchor: 'hip', steady: true, dur: 0.38, hold: 0.05, frames: [
+      { t: 4, aL: [155, 70], aR: [205, 125], lR: [176, 232, 200], lL: [182, 180, 150], lift: 0.6 },
+      { t: 4, aR: [155, 70], aL: [205, 125], lL: [176, 232, 200], lR: [182, 180, 150], lift: 0.6 },
+    ] },
+  },
+  {
+    id: 'lateral-leg-swing', name: 'Side-to-Side Leg Swings', type: 'stretch', mode: 'reps', reps: 10, sided: true,
+    primary: ['adductors', 'glutes'], secondary: ['hipFlexors'],
+    cues: ['Face a wall and rest your hands on it.', 'Swing one leg across in front of you, then out to the side.', 'Keep your hips square and your torso still.', 'Start small and let the range grow.'],
+    anim: { view: 'front', anchor: 'ankleL', dur: 0.75, hold: 0.1, frames: [
+      { t: 0, aL: [215, 135], aR: [145, 225], lL: [182, 180], lR: [206, 204] },
+      { t: 0, aL: [215, 135], aR: [145, 225], lL: [182, 180], lR: [142, 144] },
+    ] },
+  },
+  {
+    id: 'walking-lunge', name: 'Shallow Walking Lunge', type: 'strength', mode: 'time', duration: 40,
+    primary: ['quads', 'glutes'], secondary: ['hamstrings', 'hipFlexors'],
+    cues: ['Step forward into a short, shallow lunge — no deeper than halfway.', 'Keep your front knee over your ankle.', 'Push off and step through with the other leg.', 'Smooth and controlled at half speed.'],
+    anim: { dur: 0.9, frames: [
+      { t: 2, aL: [190, 180], aR: [170, 175], lL: [184, 182], lR: [176, 180] },
+      { t: 2, aL: [160, 150], aR: [200, 200], lR: [128, 178], lL: [210, 248, 168] },
+    ] },
+  },
+  {
+    id: 'side-shuffle', name: 'Side Shuffle', type: 'strength', mode: 'time', duration: 40,
+    primary: ['glutes', 'adductors'], secondary: ['quads', 'calves'],
+    cues: ['Get in a low athletic stance: knees bent, chest up.', 'Shuffle sideways without crossing or clicking your feet.', 'Push off the trailing foot.', 'Go both directions at half speed.'],
+    anim: { view: 'front', anchor: 'hip', steady: true, dur: 0.32, hold: 0.05, frames: [
+      { t: 0, aL: [200, 150], aR: [160, 210], lL: [200, 172], lR: [160, 188], lift: 0.4 },
+      { t: 0, aL: [200, 150], aR: [160, 210], lL: [196, 168], lR: [164, 192], lift: 0.4 },
+    ] },
+  },
+  {
+    id: 'backpedal', name: 'Backpedal', type: 'strength', mode: 'time', duration: 40,
+    primary: ['quads', 'calves'], secondary: ['hamstrings', 'glutes'],
+    cues: ['Stay low with your weight on the balls of your feet.', 'Take quick, short steps backward.', 'Keep your chest over your knees and arms pumping.', 'Half speed — look over your shoulder now and then.'],
+    anim: { anchor: 'hip', steady: true, dur: 0.32, hold: 0.05, frames: [
+      { t: 12, aL: [140, 70], aR: [210, 130], lR: [150, 205, 120], lL: [206, 200, 140], lift: 0.5 },
+      { t: 12, aR: [140, 70], aL: [210, 130], lL: [150, 205, 120], lR: [206, 200, 140], lift: 0.5 },
+    ] },
+  },
+  {
+    id: 'build-up-sprints', name: 'Build-Up Sprints', type: 'strength', mode: 'reps', reps: 4,
+    primary: ['quads', 'hamstrings', 'glutes'], secondary: ['calves', 'hipFlexors'],
+    cues: ['Run the length of the court — each rep is one length.', 'First at about 50%, then 75%, then 90%.', 'Drive your arms and stay tall.', 'Ease to a stop; walk back to start.'],
+    anim: { anchor: 'hip', steady: true, dur: 0.34, hold: 0.04, frames: [
+      { t: 12, aL: [130, 60], aR: [225, 150], lR: [118, 205, 120], lL: [212, 268, 220], lift: 1.5 },
+      { t: 12, aR: [130, 60], aL: [225, 150], lL: [118, 205, 120], lR: [212, 268, 220], lift: 1.5 },
+    ] },
+  },
+  {
+    id: 'cut-and-stop', name: 'Cuts & Stops', type: 'strength', mode: 'reps', reps: 6,
+    primary: ['quads', 'glutes'], secondary: ['adductors', 'calves'],
+    cues: ['Jog a few steps, then plant and change direction.', 'Sink your hips and keep the knee over the foot as you plant.', 'Mix in a few quick stops.', 'Half speed only — this is a rehearsal, not a sprint.'],
+    anim: { view: 'front', anchor: 'ankleR', dur: 0.7, frames: [
+      { t: 0, aL: [200, 150], aR: [160, 210], lL: [186, 178], lR: [174, 182] },
+      { t: -6, pv: 0, aL: [215, 160], aR: [165, 200], lL: [208, 176], lR: [160, 164] },
+    ] },
+  },
 ];
