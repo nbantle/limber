@@ -2,6 +2,13 @@
 // the app shows everything newer than the last note a person has seen, once, after the update loads.
 export const RELEASES = [
   {
+    id: 10,
+    date: 'November 2026',
+    items: [
+      ['body', 'Knee Rehab: Week 3 Strength', 'A tougher, loaded knee routine in Explore → Recovery — goblet squats, dumbbell step-ups, step-downs, Romanian deadlifts and more — with three new exercises.'],
+    ],
+  },
+  {
     id: 9,
     date: 'November 2026',
     items: [

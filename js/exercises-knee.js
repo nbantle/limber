@@ -54,6 +54,24 @@ export const KNEE = [
     ] },
   },
   {
+    id: 'db-step-up', name: 'Dumbbell Step-Up', type: 'weights', mode: 'reps', reps: 10, sets: 3, sided: true, weight: 15, equipment: 'Dumbbells',
+    primary: ['quads', 'glutes'], secondary: ['hamstrings', 'calves'],
+    cues: ['Hold a dumbbell in each hand, arms long at your sides.', 'Step onto an 8–12 inch box or stair with your whole foot.', 'Press through that heel to stand tall — don\'t push off the back foot.', 'Lower back down slowly with control.'],
+    anim: { gear: { kind: 'db', axis: 'perp' }, anchor: 'ankleR', steady: true, props: [{ type: 'box', at: 'ankleR', dx: 1.5, dy: 2.4, w: 14 }], dur: 1.4, frames: [
+      { t: 8, aL: [176, 178], aR: [182, 180], lL: [180, 180], lR: [118, 190] },
+      { t: 2, aL: [178, 180], aR: [180, 180], lR: [180, 180], lL: [196, 236, 200] },
+    ] },
+  },
+  {
+    id: 'step-down', name: 'Step-Down', type: 'strength', mode: 'reps', reps: 8, sets: 3, sided: true,
+    primary: ['quads'], secondary: ['glutes', 'calves'],
+    cues: ['Stand on a low step on one leg, the other foot hanging off the front.', 'Bend the standing knee and lower slowly — count 3 seconds down.', 'Lightly tap the other heel to the floor, then stand back up.', 'Keep the standing knee in line with your toes; don\'t let it cave in.'],
+    anim: { anchor: 'ankleR', steady: true, props: [{ type: 'box', at: 'ankleR', dx: -1.5, dy: 2.4, w: 9 }], dur: 1.8, hold: 0.2, frames: [
+      { t: 2, aL: [110, 100], aR: [112, 102], lR: [180, 180], lL: [154, 174, 80], lift: 7 },
+      { t: 22, aL: [98, 92], aR: [100, 94], lR: [130, 210], lL: [152, 172, 75] },
+    ] },
+  },
+  {
     id: 'standing-hamstring-curl', name: 'Standing Hamstring Curl', type: 'strength', mode: 'reps', reps: 12, sided: true,
     primary: ['hamstrings'], secondary: ['calves'],
     cues: ['Stand tall with your hands on a wall or counter.', 'Bend one knee and bring your heel up toward your glutes.', 'Keep your thighs side by side.', 'Lower slowly over 3 seconds.'],

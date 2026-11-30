@@ -7,6 +7,16 @@ const HIPS_F = { aL: [215, 135], aR: [145, 225] }; // hands on hips, front view
 const FEET = { kind: 'band', to: 'feet' };
 
 export const BANDS = [
+  // ───────────── Knee ─────────────
+  {
+    id: 'terminal-knee-extension', name: 'Banded Terminal Knee Extension', type: 'bands', mode: 'reps', reps: 15, sets: 3, sided: true, band: 2, equipment: 'Loop band and a post',
+    primary: ['quads'], secondary: ['glutes', 'calves'],
+    cues: ['Loop a band around a post at knee height and step into it, band behind one knee.', 'Step back until the band pulls the knee slightly bent.', 'Squeeze the thigh and straighten the knee fully against the band.', 'Hold 1–2 seconds, then let it bend back slowly.'],
+    anim: { gear: { kind: 'band', to: 'anchor', from: 'kneeR', at: 'kneeR', dx: 16, dy: 0 }, anchor: 'ankleR', dur: 1.4, hold: 0.3, frames: [
+      { t: 6, aL: [176, 176], aR: [184, 184], lL: [186, 182], lR: [166, 196] },
+      { t: 2, aL: [178, 178], aR: [182, 182], lL: [186, 182], lR: [180, 180] },
+    ] },
+  },
   // ───────────── Upper body ─────────────
   {
     id: 'band-pull-apart', name: 'Band Pull-Apart', type: 'bands', mode: 'reps', reps: 15, sets: 3, band: 1, equipment: 'Resistance band',

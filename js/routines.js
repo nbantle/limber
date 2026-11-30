@@ -149,6 +149,13 @@ export const EXPLORE = [
     steps: [R('straight-leg-raise', 12, 3, ONE), R('glute-bridge', 10, 3), R('mini-squat', 12, 3), R('step-up', 10, 3), R('standing-hamstring-curl', 12, 3), T('wall-sit-shallow', 30, { sets: 3 })],
   },
   {
+    id: 'x-knee-strength-3', name: 'Knee Rehab: Week 3 Strength', goal: 'Recovery', level: 'Intermediate', rest: 45,
+    desc: 'Loaded strength for after week 2, three days a week on alternate days (e.g. Mon, Wed, Fri). Start light — about 15–25 lb on the goblet squat and deadlifts — so the last 2 reps of each set are hard but clean; add 5 lb when every set feels easy. Squat and lunge only as deep as stays pain-free, work the wall sit from 60° toward 90°, and hold a dumbbell for the calf raises if you like. Same rules: pain 3/10 or less and settled within an hour, no worse the next morning, no twisting under load.',
+    steps: [R('band-glute-bridge', 12, 3), R('goblet-squat', 10, 3, { weight: 20 }), R('db-step-up', 10, 3, { weight: 15 }), R('step-down', 8, 3),
+      R('db-rdl', 10, 3, { weight: 20 }), R('reverse-lunge', 8, 3), R('terminal-knee-extension', 15, 3), T('wall-sit', 30, { sets: 3 }),
+      R('calf-raises', 15, 3), R('band-lateral-walk', 15, 2)],
+  },
+  {
     id: 'x-knee-balance', name: 'Knee Rehab: Balance', goal: 'Recovery', level: 'Beginner', rest: 10,
     desc: 'Daily in week 2, right after your strength routine. Barefoot, next to a wall. Only try eyes closed once eyes-open is easy.',
     steps: [T('single-leg-stand', 30, { sets: 3 }), T('single-leg-stand-eyes-closed', 15, { sets: 3 }), T('tandem-walk', 30, { sets: 2 })],

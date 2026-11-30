@@ -24,6 +24,7 @@ import { C, mix } from './palette.js';
 //   Resistance bands: { kind: 'band', to: 'hands' | 'feet' | 'anchor' | 'knees', at, dx, dy, behind }.
 //   'hands' stretches between the grips, 'feet' runs from each grip down under that foot, 'anchor' runs to
 //   a fixed point (at + dx/dy, from the first frame), 'knees' is a loop around the thighs. behind: draw it behind the body.
+//   With to: 'anchor', from: '<joint>' runs the band from that joint instead of the hands.
 
 const LEN = { torso: 24, shoulderAt: 21, neck: 2.5, headR: 5, ua: 12.5, fa: 12, th: 18, sh: 18, foot: 6, footFront: 3.2 };
 export const GLUTE = { r: 3.8, off: 1.2 }; // side-view seat: circle tucked behind the hip, between torso and thighs
@@ -106,6 +107,15 @@ function bandParts(J, gear, view, anchor, color) {
   const line = (list, a, b) => list.push({ tag: 'path', d: `M${f2(a[0])} ${f2(a[1])}L${f2(b[0])} ${f2(b[1])}`, stroke: color, 'stroke-width': 1.4, 'stroke-linecap': 'round', fill: 'none' });
   const layer = (s) => (gear.behind || (side && s === 'L') ? out.far : out.near);
   if (gear.to === 'hands') { line(gear.behind ? out.far : out.near, grip(J, 'L').p, grip(J, 'R').p); return out; }
+  // from: a joint the band loops around (e.g. 'kneeR' for a terminal knee extension), pulled toward the anchor.
+  if (gear.to === 'anchor' && gear.from) {
+    if (anchor) {
+      line(out.near, J[gear.from], anchor);
+      out.far.push({ tag: 'circle', cx: f2(anchor[0]), cy: f2(anchor[1]), r: 1.3, fill: GEAR.plate });
+      out.pts.push([anchor[0], anchor[1], 1.5]);
+    }
+    return out;
+  }
   if (gear.to === 'knees') {
     const at = (s) => { const h = J['hip' + s], k = J['knee' + s]; return [h[0] + (k[0] - h[0]) * 0.8, h[1] + (k[1] - h[1]) * 0.8]; };
     if (side) {
